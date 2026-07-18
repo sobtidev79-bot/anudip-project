@@ -7,7 +7,7 @@ DB_CONFIG = {
     "port": "5432",
     "database": "movie_booking_db",   
     "user": "postgres",               
-    "password": "103167@hd"      
+    "password": "your_password_here"    
 }
 
 
